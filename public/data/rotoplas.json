@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T07:28-05:00",
+ "actualizado": "2026-11-30T08:17-05:00",
  "datos_hasta": "2026-11-28",
  "moneda": "PEN",
  "acumulado": {
@@ -4584,147 +4584,147 @@
     "asesor": "Alberto",
     "importe": 214082.76,
     "ultimo_contacto": "2026-09-08",
-    "dias_sin_contacto": 82
+    "dias_sin_contacto": 83
    },
    {
     "caso": "15507",
     "asesor": "Jair",
     "importe": 173784.0,
     "ultimo_contacto": "2026-10-02",
-    "dias_sin_contacto": 58
+    "dias_sin_contacto": 59
    },
    {
     "caso": "30114",
     "asesor": "Facundo",
     "importe": 173570.0,
     "ultimo_contacto": "2026-11-24",
-    "dias_sin_contacto": 5
+    "dias_sin_contacto": 6
    },
    {
     "caso": "21754",
     "asesor": "Nati",
     "importe": 173170.0,
     "ultimo_contacto": "2026-10-14",
-    "dias_sin_contacto": 46
+    "dias_sin_contacto": 47
    },
    {
     "caso": "14586",
     "asesor": "Jair",
     "importe": 170000.0,
     "ultimo_contacto": "2026-09-22",
-    "dias_sin_contacto": 68
+    "dias_sin_contacto": 69
    },
    {
     "caso": "15513",
     "asesor": "Jair",
     "importe": 107683.08,
     "ultimo_contacto": "2026-09-15",
-    "dias_sin_contacto": 75
+    "dias_sin_contacto": 76
    },
    {
     "caso": "16293",
     "asesor": "Jair",
     "importe": 63417.0,
     "ultimo_contacto": "2026-09-12",
-    "dias_sin_contacto": 78
+    "dias_sin_contacto": 79
    },
    {
     "caso": "16860",
     "asesor": "Nati",
     "importe": 56999.5,
     "ultimo_contacto": "2026-09-15",
-    "dias_sin_contacto": 75
+    "dias_sin_contacto": 76
    },
    {
     "caso": "16613",
     "asesor": "Alberto",
     "importe": 48986.8,
     "ultimo_contacto": "2026-09-14",
-    "dias_sin_contacto": 76
+    "dias_sin_contacto": 77
    },
    {
     "caso": "14284",
     "asesor": "Jair",
     "importe": 45041.36,
     "ultimo_contacto": "2026-10-15",
-    "dias_sin_contacto": 45
+    "dias_sin_contacto": 46
    },
    {
     "caso": "16126",
     "asesor": "Alberto",
     "importe": 37025.0,
     "ultimo_contacto": "2026-09-11",
-    "dias_sin_contacto": 79
+    "dias_sin_contacto": 80
    },
    {
     "caso": "16151",
     "asesor": "Nati",
     "importe": 35894.0,
     "ultimo_contacto": "2026-09-11",
-    "dias_sin_contacto": 79
+    "dias_sin_contacto": 80
    },
    {
     "caso": "15763",
     "asesor": "Jair",
     "importe": 32108.0,
     "ultimo_contacto": "2026-09-22",
-    "dias_sin_contacto": 68
+    "dias_sin_contacto": 69
    },
    {
     "caso": "16820",
     "asesor": "Jair",
     "importe": 30322.0,
     "ultimo_contacto": "2026-09-22",
-    "dias_sin_contacto": 68
+    "dias_sin_contacto": 69
    },
    {
     "caso": "15538",
     "asesor": "Alberto",
     "importe": 22722.0,
     "ultimo_contacto": "2026-09-09",
-    "dias_sin_contacto": 81
+    "dias_sin_contacto": 82
    },
    {
     "caso": "14219",
     "asesor": "Jair",
     "importe": 13312.42,
     "ultimo_contacto": "2026-09-10",
-    "dias_sin_contacto": 80
+    "dias_sin_contacto": 81
    },
    {
     "caso": "15542",
     "asesor": "Jair",
     "importe": 12166.9,
     "ultimo_contacto": "2026-09-15",
-    "dias_sin_contacto": 75
+    "dias_sin_contacto": 76
    },
    {
     "caso": "30040",
     "asesor": "Facundo",
     "importe": 11286.26,
     "ultimo_contacto": "2026-11-25",
-    "dias_sin_contacto": 4
+    "dias_sin_contacto": 5
    },
    {
     "caso": "31029",
     "asesor": "Jair",
     "importe": 8663.8,
     "ultimo_contacto": "2026-11-23",
-    "dias_sin_contacto": 6
+    "dias_sin_contacto": 7
    },
    {
     "caso": "30606",
     "asesor": "Facundo",
     "importe": 8299.0,
     "ultimo_contacto": "2026-11-24",
-    "dias_sin_contacto": 5
+    "dias_sin_contacto": 6
    },
    {
     "caso": "15163",
     "asesor": "Jair",
     "importe": 7966.31,
     "ultimo_contacto": "2026-09-10",
-    "dias_sin_contacto": 80
+    "dias_sin_contacto": 81
    }
   ]
  },
