@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-04T07:38-05:00",
- "datos_hasta": "2026-12-03",
+ "actualizado": "2026-12-04T11:34-05:00",
+ "datos_hasta": "2026-12-04",
  "moneda": "PEN",
  "acumulado": {
-  "venta": 2197177.66,
+  "venta": 2200529.66,
   "objetivo": 2982948.0,
-  "cumplimiento": 0.7366,
-  "casos": 1067,
-  "unidades": 2310.0
+  "cumplimiento": 0.7377,
+  "casos": 1069,
+  "unidades": 2314.0
  },
  "meses": [
   {
@@ -3526,19 +3526,19 @@
   {
    "periodo": "2026-12",
    "nombre": "Diciembre 2026",
-   "venta": 96137.25,
+   "venta": 99489.25,
    "objetivo": 420118.0,
-   "cumplimiento": 0.2288,
-   "casos": 32,
-   "unidades": 85.0,
-   "ticket": 3004.29,
-   "venta_whatsapp": 96137.25,
+   "cumplimiento": 0.2368,
+   "casos": 34,
+   "unidades": 89.0,
+   "ticket": 2926.15,
+   "venta_whatsapp": 99489.25,
    "venta_llamada": 0.0,
    "semanas": [
     {
      "semana": 1,
-     "venta": 96137.25,
-     "casos": 32
+     "venta": 99489.25,
+     "casos": 34
     }
    ],
    "dias": [
@@ -3556,6 +3556,11 @@
      "fecha": "2026-12-03",
      "venta": 17304.85,
      "casos": 9
+    },
+    {
+     "fecha": "2026-12-04",
+     "venta": 3352.0,
+     "casos": 2
     }
    ],
    "asesores": [
@@ -3569,10 +3574,10 @@
     },
     {
      "nombre": "Facundo",
-     "venta": 30741.0,
-     "lineas": 14,
-     "unidades": 15.0,
-     "casos": 11,
+     "venta": 34093.0,
+     "lineas": 17,
+     "unidades": 19.0,
+     "casos": 13,
      "meta": 140039.33
     },
     {
@@ -3608,10 +3613,10 @@
     },
     {
      "nombre": "Cisterna",
-     "venta": 3085.0,
-     "lineas": 1,
-     "unidades": 1.0,
-     "casos": 1
+     "venta": 6170.0,
+     "lineas": 2,
+     "unidades": 2.0,
+     "casos": 2
     },
     {
      "nombre": "Accesorios industriales",
@@ -3619,6 +3624,13 @@
      "lineas": 5,
      "unidades": 5.0,
      "casos": 1
+    },
+    {
+     "nombre": "Purificadores",
+     "venta": 1546.2,
+     "lineas": 9,
+     "unidades": 14.0,
+     "casos": 9
     },
     {
      "nombre": "Bombas",
@@ -3635,13 +3647,6 @@
      "casos": 1
     },
     {
-     "nombre": "Purificadores",
-     "venta": 1417.2,
-     "lineas": 8,
-     "unidades": 13.0,
-     "casos": 8
-    },
-    {
      "nombre": "Termas",
      "venta": 848.2,
      "lineas": 2,
@@ -3650,10 +3655,10 @@
     },
     {
      "nombre": "Otros",
-     "venta": 385.0,
-     "lineas": 4,
-     "unidades": 5.0,
-     "casos": 4
+     "venta": 523.0,
+     "lineas": 5,
+     "unidades": 7.0,
+     "casos": 5
     },
     {
      "nombre": "Servicio",
@@ -3686,6 +3691,13 @@
      "casos": 1
     },
     {
+     "nombre": "Cisterna de agua Garantía de por vida* 2,800 Litros",
+     "venta": 6170.0,
+     "lineas": 2,
+     "unidades": 2.0,
+     "casos": 2
+    },
+    {
      "nombre": "TANQUE INDUSTRIAL PARA AGUA 5,000L SIN ACCESORIOS",
      "venta": 5611.0,
      "lineas": 1,
@@ -3712,13 +3724,6 @@
      "lineas": 2,
      "unidades": 2.0,
      "casos": 2
-    },
-    {
-     "nombre": "Cisterna de agua Garantía de por vida* 2,800 Litros",
-     "venta": 3085.0,
-     "lineas": 1,
-     "unidades": 1.0,
-     "casos": 1
     },
     {
      "nombre": "Tanque 250L Arena Rotoplas",
@@ -3773,16 +3778,23 @@
    "provincias": [
     {
      "nombre": "Lima",
-     "venta": 71495.45,
-     "lineas": 36,
-     "unidades": 68.0,
-     "casos": 27
+     "venta": 71762.45,
+     "lineas": 38,
+     "unidades": 71.0,
+     "casos": 28
     },
     {
      "nombre": "Chilcayo",
      "venta": 20975.8,
      "lineas": 1,
      "unidades": 2.0,
+     "casos": 1
+    },
+    {
+     "nombre": "Callao",
+     "venta": 3085.0,
+     "lineas": 1,
+     "unidades": 1.0,
      "casos": 1
     },
     {
@@ -3817,10 +3829,10 @@
    "origen": [
     {
      "nombre": "Whatsapp entrante",
-     "venta": 93038.5,
-     "lineas": 39,
-     "unidades": 82.0,
-     "casos": 29
+     "venta": 96390.5,
+     "lineas": 42,
+     "unidades": 86.0,
+     "casos": 31
     },
     {
      "nombre": "Llamada entrante",
@@ -3840,17 +3852,17 @@
     },
     {
      "nombre": "Pagina web",
-     "venta": 14263.55,
-     "lineas": 28,
-     "unidades": 39.0,
-     "casos": 23
+     "venta": 17615.55,
+     "lineas": 31,
+     "unidades": 43.0,
+     "casos": 25
     }
    ],
    "tramos_ticket": [
     {
      "tramo": "< 500",
-     "casos": 13,
-     "venta": 2819.4
+     "casos": 14,
+     "venta": 3086.4
     },
     {
      "tramo": "500–1.000",
@@ -3864,8 +3876,8 @@
     },
     {
      "tramo": "2.000–5.000",
-     "casos": 2,
-     "venta": 5839.0
+     "casos": 3,
+     "venta": 8924.0
     },
     {
      "tramo": "5.000–10.000",
@@ -3922,17 +3934,17 @@
      "familia": "Cisterna"
     },
     {
+     "caso": "33107",
+     "venta": 3085.0,
+     "provincia": "Callao",
+     "asesor": "Facundo",
+     "familia": "Cisterna"
+    },
+    {
      "caso": "32760",
      "venta": 2754.0,
      "provincia": "Arequipa",
      "asesor": "Alberto",
-     "familia": "Tanque"
-    },
-    {
-     "caso": "31935",
-     "venta": 1589.0,
-     "provincia": "Lima",
-     "asesor": "Facundo",
      "familia": "Tanque"
     }
    ]
@@ -4019,13 +4031,13 @@
   {
    "periodo": "2026-12",
    "gestionados": 20,
-   "contactados": 11,
+   "contactados": 13,
    "vendidos": 0,
    "sin_periodo": 20,
    "conversion_real": 0.0,
    "tablero_gestionados": 0.0,
    "tablero_contactados": 0.0,
-   "tablero_convertidos": 42.0
+   "tablero_convertidos": 45.0
   },
   {
    "periodo": "sin-fecha",
@@ -4811,7 +4823,7 @@
   {
    "periodo": "2026-11",
    "leads": 460,
-   "gestionados": 174,
+   "gestionados": 178,
    "efectivos": 25,
    "vendidos": 2,
    "compraron": 5,
@@ -4840,14 +4852,14 @@
     },
     {
      "nombre": "No contesta",
-     "leads": 149,
+     "leads": 153,
      "efectivos": 0,
      "vendidos": 0,
      "compraron": 0
     },
     {
      "nombre": "Sin gestionar",
-     "leads": 286,
+     "leads": 282,
      "efectivos": 0,
      "vendidos": 0,
      "compraron": 3
@@ -4905,8 +4917,8 @@
     "numero_repetido": 9,
     "sin_origen": 0,
     "sin_asesor": 0,
-    "sin_resolucion": 286,
-    "vendio_vacio": 299,
+    "sin_resolucion": 282,
+    "vendio_vacio": 295,
     "sin_interes": 0,
     "fecha_texto": 0,
     "periodo_con_error": 460,
@@ -4918,8 +4930,8 @@
   {
    "periodo": "2026-12",
    "leads": 20,
-   "gestionados": 14,
-   "efectivos": 11,
+   "gestionados": 20,
+   "efectivos": 13,
    "vendidos": 0,
    "compraron": 0,
    "venta_cruce": 0.0,
@@ -4932,15 +4944,15 @@
      "compraron": 0
     },
     {
-     "nombre": "No contesta",
-     "leads": 3,
-     "efectivos": 0,
+     "nombre": "Atendió y no le interesa",
+     "leads": 2,
+     "efectivos": 2,
      "vendidos": 0,
      "compraron": 0
     },
     {
-     "nombre": "Sin gestionar",
-     "leads": 6,
+     "nombre": "No contesta",
+     "leads": 7,
      "efectivos": 0,
      "vendidos": 0,
      "compraron": 0
@@ -4950,7 +4962,7 @@
     {
      "nombre": "Google · Agroindustria",
      "leads": 20,
-     "efectivos": 11,
+     "efectivos": 13,
      "vendidos": 0,
      "compraron": 0
     }
@@ -4973,7 +4985,7 @@
     {
      "nombre": "Facundo",
      "leads": 6,
-     "efectivos": 0,
+     "efectivos": 2,
      "vendidos": 0,
      "compraron": 0
     }
@@ -4984,8 +4996,8 @@
     "numero_repetido": 0,
     "sin_origen": 0,
     "sin_asesor": 0,
-    "sin_resolucion": 6,
-    "vendio_vacio": 6,
+    "sin_resolucion": 0,
+    "vendio_vacio": 0,
     "sin_interes": 0,
     "fecha_texto": 0,
     "periodo_con_error": 20,
@@ -5235,7 +5247,7 @@
   "lineas_total_distinto_cant_x_precio": 9,
   "monto_diferencia_total": 7014.86,
   "lineas_periodo_distinto_fecha": 0,
-  "lineas_familia_otros": 192,
+  "lineas_familia_otros": 193,
   "leads_sin_periodo_valido": 880
  }
 }
