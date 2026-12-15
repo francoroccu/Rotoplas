@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-15T06:01-05:00",
- "datos_hasta": "2026-12-14",
+ "actualizado": "2026-12-15T14:59-05:00",
+ "datos_hasta": "2026-12-15",
  "moneda": "PEN",
  "acumulado": {
-  "venta": 2285075.31,
+  "venta": 2293453.61,
   "objetivo": 2982948.0,
-  "cumplimiento": 0.766,
+  "cumplimiento": 0.7689,
   "casos": 1091,
-  "unidades": 2409.0
+  "unidades": 2417.0
  },
  "meses": [
   {
@@ -3526,14 +3526,14 @@
   {
    "periodo": "2026-12",
    "nombre": "Diciembre 2026",
-   "venta": 184034.9,
+   "venta": 192413.2,
    "objetivo": 420118.0,
-   "cumplimiento": 0.4381,
+   "cumplimiento": 0.458,
    "casos": 56,
-   "unidades": 184.0,
-   "ticket": 3286.34,
-   "venta_whatsapp": 171426.62,
-   "venta_llamada": 12608.28,
+   "unidades": 192.0,
+   "ticket": 3435.95,
+   "venta_whatsapp": 178879.62,
+   "venta_llamada": 13533.58,
    "semanas": [
     {
      "semana": 1,
@@ -3543,6 +3543,11 @@
     {
      "semana": 2,
      "venta": 46000.53,
+     "casos": 0
+    },
+    {
+     "semana": 3,
+     "venta": 8378.3,
      "casos": 0
     }
    ],
@@ -3596,31 +3601,36 @@
      "fecha": "2026-12-14",
      "venta": 7913.81,
      "casos": 0
+    },
+    {
+     "fecha": "2026-12-15",
+     "venta": 8378.3,
+     "casos": 0
     }
    ],
    "asesores": [
     {
      "nombre": "Alberto",
-     "venta": 67244.07,
-     "lineas": 39,
-     "unidades": 56.0,
-     "casos": 32,
+     "venta": 67603.27,
+     "lineas": 40,
+     "unidades": 57.0,
+     "casos": 33,
      "meta": 140039.33
     },
     {
      "nombre": "Jair",
-     "venta": 63304.38,
-     "lineas": 41,
-     "unidades": 76.0,
-     "casos": 35,
+     "venta": 63870.48,
+     "lineas": 42,
+     "unidades": 77.0,
+     "casos": 36,
      "meta": 140039.33
     },
     {
      "nombre": "Facundo",
-     "venta": 53486.45,
-     "lineas": 46,
-     "unidades": 52.0,
-     "casos": 41,
+     "venta": 60939.45,
+     "lineas": 51,
+     "unidades": 58.0,
+     "casos": 46,
      "meta": 140039.33
     }
    ],
@@ -3634,10 +3644,10 @@
     },
     {
      "nombre": "Tanque",
-     "venta": 48329.87,
-     "lineas": 26,
-     "unidades": 33.0,
-     "casos": 26
+     "venta": 51996.77,
+     "lineas": 29,
+     "unidades": 37.0,
+     "casos": 29
     },
     {
      "nombre": "Biodigestor",
@@ -3655,17 +3665,17 @@
     },
     {
      "nombre": "Termas",
-     "venta": 9741.95,
-     "lineas": 15,
-     "unidades": 15.0,
-     "casos": 15
+     "venta": 11368.35,
+     "lineas": 18,
+     "unidades": 18.0,
+     "casos": 18
     },
     {
      "nombre": "Cisterna",
-     "venta": 6170.0,
-     "lineas": 2,
-     "unidades": 2.0,
-     "casos": 2
+     "venta": 9255.0,
+     "lineas": 3,
+     "unidades": 3.0,
+     "casos": 3
     },
     {
      "nombre": "Purificadores",
@@ -3727,10 +3737,10 @@
     },
     {
      "nombre": "Tanque plus+ 1100L GDPV Rotoplas",
-     "venta": 12178.6,
-     "lineas": 14,
-     "unidades": 14.0,
-     "casos": 14
+     "venta": 13048.5,
+     "lineas": 15,
+     "unidades": 15.0,
+     "casos": 15
     },
     {
      "nombre": "Bomba Inteligente 1/2 HP",
@@ -3789,6 +3799,13 @@
      "casos": 2
     },
     {
+     "nombre": "Cisterna 2800 L",
+     "venta": 3085.0,
+     "lineas": 1,
+     "unidades": 1.0,
+     "casos": 1
+    },
+    {
      "nombre": "Tanque plus+ 2500L SMA Rotoplas",
      "venta": 2800.0,
      "lineas": 1,
@@ -3801,22 +3818,15 @@
      "lineas": 1,
      "unidades": 6.0,
      "casos": 1
-    },
-    {
-     "nombre": "Sistema de osmosis inversa domestico",
-     "venta": 2601.2,
-     "lineas": 3,
-     "unidades": 3.0,
-     "casos": 3
     }
    ],
    "provincias": [
     {
      "nombre": "Lima",
-     "venta": 112092.58,
-     "lineas": 99,
-     "unidades": 145.0,
-     "casos": 88
+     "venta": 120470.88,
+     "lineas": 106,
+     "unidades": 153.0,
+     "casos": 95
     },
     {
      "nombre": "Chilcayo",
@@ -3885,55 +3895,55 @@
    "origen": [
     {
      "nombre": "Whatsapp entrante",
-     "venta": 175431.83,
-     "lineas": 117,
-     "unidades": 174.0,
-     "casos": 99
+     "venta": 182884.83,
+     "lineas": 122,
+     "unidades": 180.0,
+     "casos": 104
     },
     {
      "nombre": "Llamada entrante",
-     "venta": 8603.07,
-     "lineas": 9,
-     "unidades": 10.0,
-     "casos": 9
+     "venta": 9528.37,
+     "lineas": 11,
+     "unidades": 12.0,
+     "casos": 11
     }
    ],
    "pago": [
     {
      "nombre": "Transferencia",
-     "venta": 130746.12,
+     "venta": 135714.12,
      "lineas": 43,
-     "unidades": 83.0,
+     "unidades": 81.0,
      "casos": 32
     },
     {
      "nombre": "Pagina web",
-     "venta": 53288.78,
-     "lineas": 83,
-     "unidades": 101.0,
-     "casos": 76
+     "venta": 56699.08,
+     "lineas": 90,
+     "unidades": 111.0,
+     "casos": 83
     }
    ],
    "tramos_ticket": [
     {
      "tramo": "< 500",
-     "casos": 44,
-     "venta": 10206.7
+     "casos": 45,
+     "venta": 10565.9
     },
     {
      "tramo": "500–1.000",
-     "casos": 37,
-     "venta": 29694.07
+     "casos": 40,
+     "venta": 31831.17
     },
     {
      "tramo": "1.000–2.000",
-     "casos": 13,
-     "venta": 19244.91
+     "casos": 15,
+     "venta": 22041.91
     },
     {
      "tramo": "2.000–5.000",
-     "casos": 6,
-     "venta": 17111.0
+     "casos": 7,
+     "venta": 20196.0
     },
     {
      "tramo": "5.000–10.000",
@@ -4093,7 +4103,7 @@
    "conversion_real": 0.0,
    "tablero_gestionados": 0.0,
    "tablero_contactados": 0.0,
-   "tablero_convertidos": 126.0
+   "tablero_convertidos": 133.0
   },
   {
    "periodo": "sin-fecha",
@@ -5313,7 +5323,7 @@
   ]
  },
  "calidad": {
-  "ventas_sin_numero_caso": 58,
+  "ventas_sin_numero_caso": 65,
   "lineas_total_distinto_cant_x_precio": 9,
   "monto_diferencia_total": 7014.86,
   "lineas_periodo_distinto_fecha": 0,
