@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-15T14:59-05:00",
+ "actualizado": "2026-12-15T23:57-05:00",
  "datos_hasta": "2026-12-15",
  "moneda": "PEN",
  "acumulado": {
-  "venta": 2293453.61,
+  "venta": 2311931.95,
   "objetivo": 2982948.0,
-  "cumplimiento": 0.7689,
+  "cumplimiento": 0.775,
   "casos": 1091,
-  "unidades": 2417.0
+  "unidades": 2429.0
  },
  "meses": [
   {
@@ -3526,14 +3526,14 @@
   {
    "periodo": "2026-12",
    "nombre": "Diciembre 2026",
-   "venta": 192413.2,
+   "venta": 210891.54,
    "objetivo": 420118.0,
-   "cumplimiento": 0.458,
+   "cumplimiento": 0.502,
    "casos": 56,
-   "unidades": 192.0,
-   "ticket": 3435.95,
-   "venta_whatsapp": 178879.62,
-   "venta_llamada": 13533.58,
+   "unidades": 204.0,
+   "ticket": 3765.92,
+   "venta_whatsapp": 195768.96,
+   "venta_llamada": 15122.58,
    "semanas": [
     {
      "semana": 1,
@@ -3547,7 +3547,7 @@
     },
     {
      "semana": 3,
-     "venta": 8378.3,
+     "venta": 26856.64,
      "casos": 0
     }
    ],
@@ -3604,37 +3604,44 @@
     },
     {
      "fecha": "2026-12-15",
-     "venta": 8378.3,
+     "venta": 26856.64,
      "casos": 0
     }
    ],
    "asesores": [
     {
-     "nombre": "Alberto",
-     "venta": 67603.27,
-     "lineas": 40,
-     "unidades": 57.0,
-     "casos": 33,
+     "nombre": "Jair",
+     "venta": 76649.62,
+     "lineas": 48,
+     "unidades": 84.0,
+     "casos": 42,
      "meta": 140039.33
     },
     {
-     "nombre": "Jair",
-     "venta": 63870.48,
-     "lineas": 42,
-     "unidades": 77.0,
-     "casos": 36,
+     "nombre": "Alberto",
+     "venta": 71713.47,
+     "lineas": 44,
+     "unidades": 61.0,
+     "casos": 37,
      "meta": 140039.33
     },
     {
      "nombre": "Facundo",
-     "venta": 60939.45,
-     "lineas": 51,
-     "unidades": 58.0,
-     "casos": 46,
+     "venta": 62528.45,
+     "lineas": 52,
+     "unidades": 59.0,
+     "casos": 47,
      "meta": 140039.33
     }
    ],
    "familias": [
+    {
+     "nombre": "Tanque",
+     "venta": 62459.31,
+     "lineas": 35,
+     "unidades": 44.0,
+     "casos": 35
+    },
     {
      "nombre": "Tanque industrial",
      "venta": 52509.6,
@@ -3643,18 +3650,11 @@
      "casos": 3
     },
     {
-     "nombre": "Tanque",
-     "venta": 51996.77,
-     "lineas": 29,
-     "unidades": 37.0,
-     "casos": 29
-    },
-    {
      "nombre": "Biodigestor",
-     "venta": 38888.41,
-     "lineas": 7,
-     "unidades": 39.0,
-     "casos": 7
+     "venta": 45286.01,
+     "lineas": 8,
+     "unidades": 40.0,
+     "casos": 8
     },
     {
      "nombre": "Bombas",
@@ -3679,10 +3679,10 @@
     },
     {
      "nombre": "Purificadores",
-     "venta": 5435.2,
-     "lineas": 20,
-     "unidades": 28.0,
-     "casos": 20
+     "venta": 6794.4,
+     "lineas": 22,
+     "unidades": 30.0,
+     "casos": 22
     },
     {
      "nombre": "Tanque/cisterna",
@@ -3693,10 +3693,10 @@
     },
     {
      "nombre": "Otros",
-     "venta": 3415.2,
-     "lineas": 16,
-     "unidades": 27.0,
-     "casos": 16
+     "venta": 3485.2,
+     "lineas": 17,
+     "unidades": 28.0,
+     "casos": 17
     },
     {
      "nombre": "Accesorios industriales",
@@ -3707,10 +3707,10 @@
     },
     {
      "nombre": "Servicio",
-     "venta": 407.0,
-     "lineas": 6,
-     "unidades": 6.0,
-     "casos": 6
+     "venta": 596.0,
+     "lineas": 7,
+     "unidades": 7.0,
+     "casos": 7
     }
    ],
    "productos": [
@@ -3736,11 +3736,25 @@
      "casos": 1
     },
     {
+     "nombre": "Tanque plus+ 2500L GDPV Rotoplas",
+     "venta": 14221.55,
+     "lineas": 8,
+     "unidades": 9.0,
+     "casos": 8
+    },
+    {
      "nombre": "Tanque plus+ 1100L GDPV Rotoplas",
-     "venta": 13048.5,
-     "lineas": 15,
-     "unidades": 15.0,
-     "casos": 15
+     "venta": 13918.4,
+     "lineas": 16,
+     "unidades": 16.0,
+     "casos": 16
+    },
+    {
+     "nombre": "Biodigestor Autolimpiable 3000 Litros",
+     "venta": 13351.5,
+     "lineas": 2,
+     "unidades": 2.0,
+     "casos": 2
     },
     {
      "nombre": "Bomba Inteligente 1/2 HP",
@@ -3748,20 +3762,6 @@
      "lineas": 14,
      "unidades": 14.0,
      "casos": 14
-    },
-    {
-     "nombre": "Tanque plus+ 2500L GDPV Rotoplas",
-     "venta": 9454.55,
-     "lineas": 5,
-     "unidades": 6.0,
-     "casos": 5
-    },
-    {
-     "nombre": "Biodigestor Autolimpiable 3000 Litros",
-     "venta": 6953.9,
-     "lineas": 1,
-     "unidades": 1.0,
-     "casos": 1
     },
     {
      "nombre": "Cisterna de agua Garantía de por vida* 2,800 Litros",
@@ -3792,6 +3792,20 @@
      "casos": 1
     },
     {
+     "nombre": "TANQUE 2,500L (PARA PISCO Y VINO) SIN CONEXIÓN",
+     "venta": 3526.64,
+     "lineas": 1,
+     "unidades": 2.0,
+     "casos": 1
+    },
+    {
+     "nombre": "Sistema de osmosis inversa domestico",
+     "venta": 3344.4,
+     "lineas": 4,
+     "unidades": 4.0,
+     "casos": 4
+    },
+    {
      "nombre": "Biodigestor Autolimpiable 1300 Litros",
      "venta": 3146.21,
      "lineas": 2,
@@ -3804,29 +3818,15 @@
      "lineas": 1,
      "unidades": 1.0,
      "casos": 1
-    },
-    {
-     "nombre": "Tanque plus+ 2500L SMA Rotoplas",
-     "venta": 2800.0,
-     "lineas": 1,
-     "unidades": 2.0,
-     "casos": 1
-    },
-    {
-     "nombre": "Tanque 250L Arena Rotoplas",
-     "venta": 2754.0,
-     "lineas": 1,
-     "unidades": 6.0,
-     "casos": 1
     }
    ],
    "provincias": [
     {
      "nombre": "Lima",
-     "venta": 120470.88,
-     "lineas": 106,
-     "unidades": 153.0,
-     "casos": 95
+     "venta": 132551.62,
+     "lineas": 116,
+     "unidades": 164.0,
+     "casos": 105
     },
     {
      "nombre": "Chilcayo",
@@ -3847,6 +3847,13 @@
      "venta": 14811.0,
      "lineas": 6,
      "unidades": 6.0,
+     "casos": 1
+    },
+    {
+     "nombre": "Huanuco",
+     "venta": 6397.6,
+     "lineas": 1,
+     "unidades": 1.0,
      "casos": 1
     },
     {
@@ -3883,22 +3890,15 @@
      "lineas": 3,
      "unidades": 4.0,
      "casos": 2
-    },
-    {
-     "nombre": "Pisco",
-     "venta": 740.0,
-     "lineas": 1,
-     "unidades": 1.0,
-     "casos": 1
     }
    ],
    "origen": [
     {
      "nombre": "Whatsapp entrante",
-     "venta": 182884.83,
-     "lineas": 122,
-     "unidades": 180.0,
-     "casos": 104
+     "venta": 201363.17,
+     "lineas": 133,
+     "unidades": 192.0,
+     "casos": 115
     },
     {
      "nombre": "Llamada entrante",
@@ -3911,44 +3911,44 @@
    "pago": [
     {
      "nombre": "Transferencia",
-     "venta": 135714.12,
-     "lineas": 43,
-     "unidades": 81.0,
-     "casos": 32
+     "venta": 139926.76,
+     "lineas": 46,
+     "unidades": 85.0,
+     "casos": 35
     },
     {
      "nombre": "Pagina web",
-     "venta": 56699.08,
-     "lineas": 90,
-     "unidades": 111.0,
-     "casos": 83
+     "venta": 70964.78,
+     "lineas": 98,
+     "unidades": 119.0,
+     "casos": 91
     }
    ],
    "tramos_ticket": [
     {
      "tramo": "< 500",
-     "casos": 45,
-     "venta": 10565.9
+     "casos": 47,
+     "venta": 10824.9
     },
     {
      "tramo": "500–1.000",
-     "casos": 40,
-     "venta": 31831.17
+     "casos": 43,
+     "venta": 34060.27
     },
     {
      "tramo": "1.000–2.000",
-     "casos": 15,
-     "venta": 22041.91
+     "casos": 19,
+     "venta": 28107.91
     },
     {
      "tramo": "2.000–5.000",
-     "casos": 7,
-     "venta": 20196.0
+     "casos": 8,
+     "venta": 23722.64
     },
     {
      "tramo": "5.000–10.000",
-     "casos": 4,
-     "venta": 24960.41
+     "casos": 5,
+     "venta": 31358.01
     },
     {
      "tramo": "> 10.000",
@@ -4001,17 +4001,17 @@
     },
     {
      "caso": "s/n",
+     "venta": 6397.6,
+     "provincia": "Huanuco",
+     "asesor": "Jair",
+     "familia": "Biodigestor"
+    },
+    {
+     "caso": "s/n",
      "venta": 5667.71,
      "provincia": "Piura",
      "asesor": "Jair",
      "familia": "Tanque"
-    },
-    {
-     "caso": "32840",
-     "venta": 5030.4,
-     "provincia": "Lima",
-     "asesor": "Jair",
-     "familia": "Biodigestor"
     }
    ]
   }
@@ -4103,7 +4103,7 @@
    "conversion_real": 0.0,
    "tablero_gestionados": 0.0,
    "tablero_contactados": 0.0,
-   "tablero_convertidos": 133.0
+   "tablero_convertidos": 144.0
   },
   {
    "periodo": "sin-fecha",
@@ -5323,11 +5323,11 @@
   ]
  },
  "calidad": {
-  "ventas_sin_numero_caso": 65,
+  "ventas_sin_numero_caso": 76,
   "lineas_total_distinto_cant_x_precio": 9,
   "monto_diferencia_total": 7014.86,
   "lineas_periodo_distinto_fecha": 0,
-  "lineas_familia_otros": 204,
+  "lineas_familia_otros": 205,
   "leads_sin_periodo_valido": 880
  }
 }
