@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-17T01:51-05:00",
- "datos_hasta": "2026-12-16",
+ "actualizado": "2026-12-17T12:07-05:00",
+ "datos_hasta": "2026-12-17",
  "moneda": "PEN",
  "acumulado": {
-  "venta": 2346390.18,
+  "venta": 2350112.9,
   "objetivo": 2982948.0,
-  "cumplimiento": 0.7866,
+  "cumplimiento": 0.7878,
   "casos": 1091,
-  "unidades": 2459.0
+  "unidades": 2471.0
  },
  "meses": [
   {
@@ -3526,13 +3526,13 @@
   {
    "periodo": "2026-12",
    "nombre": "Diciembre 2026",
-   "venta": 245349.77,
+   "venta": 249072.49,
    "objetivo": 420118.0,
-   "cumplimiento": 0.584,
+   "cumplimiento": 0.5929,
    "casos": 56,
-   "unidades": 234.0,
-   "ticket": 4381.25,
-   "venta_whatsapp": 205840.28,
+   "unidades": 246.0,
+   "ticket": 4447.72,
+   "venta_whatsapp": 209563.0,
    "venta_llamada": 39509.49,
    "semanas": [
     {
@@ -3547,7 +3547,7 @@
     },
     {
      "semana": 3,
-     "venta": 61314.87,
+     "venta": 65037.59,
      "casos": 0
     }
    ],
@@ -3611,31 +3611,36 @@
      "fecha": "2026-12-16",
      "venta": 34458.23,
      "casos": 0
+    },
+    {
+     "fecha": "2026-12-17",
+     "venta": 3722.72,
+     "casos": 0
     }
    ],
    "asesores": [
     {
      "nombre": "Jair",
-     "venta": 88641.42,
-     "lineas": 55,
-     "unidades": 91.0,
-     "casos": 49,
+     "venta": 90136.78,
+     "lineas": 57,
+     "unidades": 93.0,
+     "casos": 51,
      "meta": 140039.33
     },
     {
      "nombre": "Alberto",
-     "venta": 84659.2,
-     "lineas": 57,
-     "unidades": 76.0,
-     "casos": 50,
+     "venta": 85885.56,
+     "lineas": 58,
+     "unidades": 77.0,
+     "casos": 51,
      "meta": 140039.33
     },
     {
      "nombre": "Facundo",
-     "venta": 72049.15,
-     "lineas": 60,
-     "unidades": 67.0,
-     "casos": 55,
+     "venta": 73050.15,
+     "lineas": 68,
+     "unidades": 76.0,
+     "casos": 63,
      "meta": 140039.33
     }
    ],
@@ -3663,10 +3668,10 @@
     },
     {
      "nombre": "Bombas",
-     "venta": 16170.09,
-     "lineas": 23,
-     "unidades": 23.0,
-     "casos": 22
+     "venta": 18891.81,
+     "lineas": 26,
+     "unidades": 26.0,
+     "casos": 25
     },
     {
      "nombre": "Termas",
@@ -3684,10 +3689,10 @@
     },
     {
      "nombre": "Purificadores",
-     "venta": 7241.8,
-     "lineas": 24,
-     "unidades": 33.0,
-     "casos": 24
+     "venta": 7370.8,
+     "lineas": 25,
+     "unidades": 34.0,
+     "casos": 25
     },
     {
      "nombre": "Accesorios industriales",
@@ -3697,18 +3702,18 @@
      "casos": 12
     },
     {
+     "nombre": "Otros",
+     "venta": 4497.2,
+     "lineas": 25,
+     "unidades": 38.0,
+     "casos": 25
+    },
+    {
      "nombre": "Tanque/cisterna",
      "venta": 3639.0,
      "lineas": 2,
      "unidades": 2.0,
      "casos": 2
-    },
-    {
-     "nombre": "Otros",
-     "venta": 3625.2,
-     "lineas": 18,
-     "unidades": 30.0,
-     "casos": 18
     },
     {
      "nombre": "Servicio",
@@ -3811,27 +3816,27 @@
      "casos": 2
     },
     {
+     "nombre": "Bomba Inteligente 1.2 HP",
+     "venta": 3892.36,
+     "lineas": 3,
+     "unidades": 3.0,
+     "casos": 3
+    },
+    {
      "nombre": "TANQUE 2,500L (PARA PISCO Y VINO) SIN CONEXIÓN",
      "venta": 3526.64,
      "lineas": 1,
      "unidades": 2.0,
      "casos": 1
-    },
-    {
-     "nombre": "Sistema de osmosis inversa domestico",
-     "venta": 3344.4,
-     "lineas": 4,
-     "unidades": 4.0,
-     "casos": 4
     }
    ],
    "provincias": [
     {
      "nombre": "Lima",
-     "venta": 165676.85,
-     "lineas": 143,
-     "unidades": 193.0,
-     "casos": 132
+     "venta": 169130.57,
+     "lineas": 153,
+     "unidades": 204.0,
+     "casos": 142
     },
     {
      "nombre": "Chilcayo",
@@ -3842,10 +3847,10 @@
     },
     {
      "nombre": "Piura",
-     "venta": 19783.62,
-     "lineas": 3,
-     "unidades": 3.0,
-     "casos": 3
+     "venta": 20052.62,
+     "lineas": 4,
+     "unidades": 4.0,
+     "casos": 4
     },
     {
      "nombre": "San Juan De Siguas",
@@ -3900,10 +3905,10 @@
    "origen": [
     {
      "nombre": "Whatsapp entrante",
-     "venta": 213023.49,
-     "lineas": 147,
-     "unidades": 208.0,
-     "casos": 129
+     "venta": 216746.21,
+     "lineas": 158,
+     "unidades": 220.0,
+     "casos": 140
     },
     {
      "nombre": "Llamada saliente",
@@ -3930,17 +3935,17 @@
     },
     {
      "nombre": "Pagina web",
-     "venta": 79815.2,
-     "lineas": 109,
-     "unidades": 131.0,
-     "casos": 102
+     "venta": 83537.92,
+     "lineas": 120,
+     "unidades": 143.0,
+     "casos": 113
     }
    ],
    "tramos_ticket": [
     {
      "tramo": "< 500",
-     "casos": 57,
-     "venta": 12712.9
+     "casos": 66,
+     "venta": 13982.9
     },
     {
      "tramo": "500–1.000",
@@ -3949,8 +3954,8 @@
     },
     {
      "tramo": "1.000–2.000",
-     "casos": 23,
-     "venta": 33762.91
+     "casos": 25,
+     "venta": 36215.63
     },
     {
      "tramo": "2.000–5.000",
@@ -4115,7 +4120,7 @@
    "conversion_real": 0.0,
    "tablero_gestionados": 0.0,
    "tablero_contactados": 0.0,
-   "tablero_convertidos": 158.0
+   "tablero_convertidos": 169.0
   },
   {
    "periodo": "sin-fecha",
@@ -5335,11 +5340,11 @@
   ]
  },
  "calidad": {
-  "ventas_sin_numero_caso": 104,
+  "ventas_sin_numero_caso": 115,
   "lineas_total_distinto_cant_x_precio": 9,
   "monto_diferencia_total": 7014.86,
   "lineas_periodo_distinto_fecha": 0,
-  "lineas_familia_otros": 206,
+  "lineas_familia_otros": 213,
   "leads_sin_periodo_valido": 880
  }
 }
