@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-18T01:12-05:00",
- "datos_hasta": "2026-12-17",
+ "actualizado": "2026-12-18T11:38-05:00",
+ "datos_hasta": "2026-12-18",
  "moneda": "PEN",
  "acumulado": {
-  "venta": 2351821.1,
+  "venta": 2353510.1,
   "objetivo": 2982948.0,
-  "cumplimiento": 0.7884,
+  "cumplimiento": 0.789,
   "casos": 1091,
-  "unidades": 2478.0
+  "unidades": 2481.0
  },
  "meses": [
   {
@@ -3526,14 +3526,14 @@
   {
    "periodo": "2026-12",
    "nombre": "Diciembre 2026",
-   "venta": 250780.69,
+   "venta": 252469.69,
    "objetivo": 420118.0,
-   "cumplimiento": 0.5969,
+   "cumplimiento": 0.6009,
    "casos": 56,
-   "unidades": 253.0,
-   "ticket": 4478.23,
-   "venta_whatsapp": 211271.2,
-   "venta_llamada": 39509.49,
+   "unidades": 256.0,
+   "ticket": 4508.39,
+   "venta_whatsapp": 212781.2,
+   "venta_llamada": 39688.49,
    "semanas": [
     {
      "semana": 1,
@@ -3547,7 +3547,7 @@
     },
     {
      "semana": 3,
-     "venta": 66745.79,
+     "venta": 68434.79,
      "casos": 0
     }
    ],
@@ -3616,23 +3616,28 @@
      "fecha": "2026-12-17",
      "venta": 5430.92,
      "casos": 0
+    },
+    {
+     "fecha": "2026-12-18",
+     "venta": 1689.0,
+     "casos": 0
     }
    ],
    "asesores": [
     {
      "nombre": "Jair",
-     "venta": 90136.78,
-     "lineas": 57,
-     "unidades": 93.0,
-     "casos": 51,
+     "venta": 91064.78,
+     "lineas": 59,
+     "unidades": 95.0,
+     "casos": 53,
      "meta": 140039.33
     },
     {
      "nombre": "Alberto",
-     "venta": 87144.76,
-     "lineas": 64,
-     "unidades": 83.0,
-     "casos": 57,
+     "venta": 87905.76,
+     "lineas": 65,
+     "unidades": 84.0,
+     "casos": 58,
      "meta": 140039.33
     },
     {
@@ -3654,10 +3659,10 @@
     },
     {
      "nombre": "Tanque",
-     "venta": 68807.01,
-     "lineas": 41,
-     "unidades": 50.0,
-     "casos": 41
+     "venta": 69556.01,
+     "lineas": 42,
+     "unidades": 51.0,
+     "casos": 42
     },
     {
      "nombre": "Biodigestor",
@@ -3668,10 +3673,10 @@
     },
     {
      "nombre": "Bombas",
-     "venta": 18891.81,
-     "lineas": 26,
-     "unidades": 26.0,
-     "casos": 25
+     "venta": 19652.81,
+     "lineas": 27,
+     "unidades": 27.0,
+     "casos": 26
     },
     {
      "nombre": "Termas",
@@ -3689,10 +3694,10 @@
     },
     {
      "nombre": "Purificadores",
-     "venta": 8114.0,
-     "lineas": 26,
-     "unidades": 35.0,
-     "casos": 26
+     "venta": 8293.0,
+     "lineas": 27,
+     "unidades": 36.0,
+     "casos": 27
     },
     {
      "nombre": "Accesorios industriales",
@@ -3775,10 +3780,10 @@
     },
     {
      "nombre": "Bomba Inteligente 1/2 HP",
-     "venta": 11803.09,
-     "lineas": 16,
-     "unidades": 16.0,
-     "casos": 16
+     "venta": 12564.09,
+     "lineas": 17,
+     "unidades": 17.0,
+     "casos": 17
     },
     {
      "nombre": "TANQUE INDUSTRIAL PARA AGUA 5,000L SIN ACCESORIOS",
@@ -3833,10 +3838,10 @@
    "provincias": [
     {
      "nombre": "Lima",
-     "venta": 170838.77,
-     "lineas": 160,
-     "unidades": 211.0,
-     "casos": 149
+     "venta": 172527.77,
+     "lineas": 163,
+     "unidades": 214.0,
+     "casos": 152
     },
     {
      "nombre": "Chilcayo",
@@ -3905,10 +3910,10 @@
    "origen": [
     {
      "nombre": "Whatsapp entrante",
-     "venta": 218454.41,
-     "lineas": 165,
-     "unidades": 227.0,
-     "casos": 147
+     "venta": 220143.41,
+     "lineas": 168,
+     "unidades": 230.0,
+     "casos": 150
     },
     {
      "nombre": "Llamada saliente",
@@ -3928,29 +3933,29 @@
    "pago": [
     {
      "nombre": "Transferencia",
-     "venta": 165534.57,
-     "lineas": 63,
-     "unidades": 103.0,
-     "casos": 52
+     "venta": 165713.57,
+     "lineas": 64,
+     "unidades": 104.0,
+     "casos": 53
     },
     {
      "nombre": "Pagina web",
-     "venta": 85246.12,
-     "lineas": 127,
-     "unidades": 150.0,
-     "casos": 120
+     "venta": 86756.12,
+     "lineas": 129,
+     "unidades": 152.0,
+     "casos": 122
     }
    ],
    "tramos_ticket": [
     {
      "tramo": "< 500",
-     "casos": 72,
-     "venta": 14947.9
+     "casos": 73,
+     "venta": 15126.9
     },
     {
      "tramo": "500–1.000",
-     "casos": 55,
-     "venta": 42804.99
+     "casos": 57,
+     "venta": 44314.99
     },
     {
      "tramo": "1.000–2.000",
@@ -4120,7 +4125,7 @@
    "conversion_real": 0.0,
    "tablero_gestionados": 0.0,
    "tablero_contactados": 0.0,
-   "tablero_convertidos": 176.0
+   "tablero_convertidos": 179.0
   },
   {
    "periodo": "sin-fecha",
@@ -5340,7 +5345,7 @@
   ]
  },
  "calidad": {
-  "ventas_sin_numero_caso": 122,
+  "ventas_sin_numero_caso": 125,
   "lineas_total_distinto_cant_x_precio": 9,
   "monto_diferencia_total": 7014.86,
   "lineas_periodo_distinto_fecha": 0,
