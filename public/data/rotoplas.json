@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-18T11:38-05:00",
+ "actualizado": "2026-12-19T00:54-05:00",
  "datos_hasta": "2026-12-18",
  "moneda": "PEN",
  "acumulado": {
-  "venta": 2353510.1,
+  "venta": 2367013.21,
   "objetivo": 2982948.0,
-  "cumplimiento": 0.789,
+  "cumplimiento": 0.7935,
   "casos": 1091,
-  "unidades": 2481.0
+  "unidades": 2495.0
  },
  "meses": [
   {
@@ -3526,13 +3526,13 @@
   {
    "periodo": "2026-12",
    "nombre": "Diciembre 2026",
-   "venta": 252469.69,
+   "venta": 265972.8,
    "objetivo": 420118.0,
-   "cumplimiento": 0.6009,
+   "cumplimiento": 0.6331,
    "casos": 56,
-   "unidades": 256.0,
-   "ticket": 4508.39,
-   "venta_whatsapp": 212781.2,
+   "unidades": 270.0,
+   "ticket": 4749.51,
+   "venta_whatsapp": 226284.31,
    "venta_llamada": 39688.49,
    "semanas": [
     {
@@ -3547,7 +3547,7 @@
     },
     {
      "semana": 3,
-     "venta": 68434.79,
+     "venta": 81937.9,
      "casos": 0
     }
    ],
@@ -3619,25 +3619,25 @@
     },
     {
      "fecha": "2026-12-18",
-     "venta": 1689.0,
+     "venta": 15192.11,
      "casos": 0
     }
    ],
    "asesores": [
     {
-     "nombre": "Jair",
-     "venta": 91064.78,
-     "lineas": 59,
-     "unidades": 95.0,
-     "casos": 53,
+     "nombre": "Alberto",
+     "venta": 99415.87,
+     "lineas": 70,
+     "unidades": 89.0,
+     "casos": 63,
      "meta": 140039.33
     },
     {
-     "nombre": "Alberto",
-     "venta": 87905.76,
-     "lineas": 65,
-     "unidades": 84.0,
-     "casos": 58,
+     "nombre": "Jair",
+     "venta": 93057.78,
+     "lineas": 68,
+     "unidades": 104.0,
+     "casos": 62,
      "meta": 140039.33
     },
     {
@@ -3666,24 +3666,24 @@
     },
     {
      "nombre": "Biodigestor",
-     "venta": 45286.01,
-     "lineas": 8,
-     "unidades": 40.0,
-     "casos": 8
+     "venta": 55773.92,
+     "lineas": 9,
+     "unidades": 41.0,
+     "casos": 9
     },
     {
      "nombre": "Bombas",
-     "venta": 19652.81,
-     "lineas": 27,
-     "unidades": 27.0,
-     "casos": 26
+     "venta": 21174.81,
+     "lineas": 29,
+     "unidades": 29.0,
+     "casos": 28
     },
     {
      "nombre": "Termas",
-     "venta": 12825.35,
-     "lineas": 21,
-     "unidades": 21.0,
-     "casos": 21
+     "venta": 13454.35,
+     "lineas": 22,
+     "unidades": 22.0,
+     "casos": 22
     },
     {
      "nombre": "Cisterna",
@@ -3694,10 +3694,10 @@
     },
     {
      "nombre": "Purificadores",
-     "venta": 8293.0,
-     "lineas": 27,
-     "unidades": 36.0,
-     "casos": 27
+     "venta": 8615.2,
+     "lineas": 29,
+     "unidades": 38.0,
+     "casos": 29
     },
     {
      "nombre": "Accesorios industriales",
@@ -3708,10 +3708,10 @@
     },
     {
      "nombre": "Otros",
-     "venta": 5013.2,
-     "lineas": 30,
-     "unidades": 43.0,
-     "casos": 30
+     "venta": 5457.2,
+     "lineas": 36,
+     "unidades": 49.0,
+     "casos": 36
     },
     {
      "nombre": "Tanque/cisterna",
@@ -3722,10 +3722,10 @@
     },
     {
      "nombre": "Servicio",
-     "venta": 596.0,
-     "lineas": 7,
-     "unidades": 7.0,
-     "casos": 7
+     "venta": 694.0,
+     "lineas": 9,
+     "unidades": 9.0,
+     "casos": 9
     }
    ],
    "productos": [
@@ -3765,6 +3765,13 @@
      "casos": 9
     },
     {
+     "nombre": "Bomba Inteligente 1/2 HP",
+     "venta": 14086.09,
+     "lineas": 19,
+     "unidades": 19.0,
+     "casos": 19
+    },
+    {
      "nombre": "Biodigestor Autolimpiable 3000 Litros",
      "venta": 13351.5,
      "lineas": 2,
@@ -3779,18 +3786,18 @@
      "casos": 2
     },
     {
-     "nombre": "Bomba Inteligente 1/2 HP",
-     "venta": 12564.09,
-     "lineas": 17,
-     "unidades": 17.0,
-     "casos": 17
-    },
-    {
      "nombre": "TANQUE INDUSTRIAL PARA AGUA 5,000L SIN ACCESORIOS",
      "venta": 11278.71,
      "lineas": 2,
      "unidades": 2.0,
      "casos": 2
+    },
+    {
+     "nombre": "Biodigestor Autolimpiable 7000 Litros",
+     "venta": 10487.91,
+     "lineas": 1,
+     "unidades": 1.0,
+     "casos": 1
     },
     {
      "nombre": "Cisterna de agua Garantía de por vida* 2,800 Litros",
@@ -3826,22 +3833,15 @@
      "lineas": 5,
      "unidades": 5.0,
      "casos": 5
-    },
-    {
-     "nombre": "Bomba Inteligente 1.2 HP",
-     "venta": 3892.36,
-     "lineas": 3,
-     "unidades": 3.0,
-     "casos": 3
     }
    ],
    "provincias": [
     {
      "nombre": "Lima",
-     "venta": 172527.77,
-     "lineas": 163,
-     "unidades": 214.0,
-     "casos": 152
+     "venta": 175196.97,
+     "lineas": 172,
+     "unidades": 223.0,
+     "casos": 161
     },
     {
      "nombre": "Chilcayo",
@@ -3863,6 +3863,13 @@
      "lineas": 6,
      "unidades": 6.0,
      "casos": 1
+    },
+    {
+     "nombre": "Chimbote",
+     "venta": 10833.91,
+     "lineas": 5,
+     "unidades": 5.0,
+     "casos": 5
     },
     {
      "nombre": "Huanuco",
@@ -3898,22 +3905,15 @@
      "lineas": 3,
      "unidades": 3.0,
      "casos": 2
-    },
-    {
-     "nombre": "Tacna",
-     "venta": 2086.0,
-     "lineas": 3,
-     "unidades": 4.0,
-     "casos": 2
     }
    ],
    "origen": [
     {
      "nombre": "Whatsapp entrante",
-     "venta": 220143.41,
-     "lineas": 168,
-     "unidades": 230.0,
-     "casos": 150
+     "venta": 233646.52,
+     "lineas": 182,
+     "unidades": 244.0,
+     "casos": 164
     },
     {
      "nombre": "Llamada saliente",
@@ -3933,29 +3933,29 @@
    "pago": [
     {
      "nombre": "Transferencia",
-     "venta": 165713.57,
-     "lineas": 64,
-     "unidades": 104.0,
-     "casos": 53
+     "venta": 177176.48,
+     "lineas": 70,
+     "unidades": 110.0,
+     "casos": 59
     },
     {
      "nombre": "Pagina web",
-     "venta": 86756.12,
-     "lineas": 129,
-     "unidades": 152.0,
-     "casos": 122
+     "venta": 88796.32,
+     "lineas": 137,
+     "unidades": 160.0,
+     "casos": 130
     }
    ],
    "tramos_ticket": [
     {
      "tramo": "< 500",
-     "casos": 73,
-     "venta": 15126.9
+     "casos": 83,
+     "venta": 15991.1
     },
     {
      "tramo": "500–1.000",
-     "casos": 57,
-     "venta": 44314.99
+     "casos": 60,
+     "venta": 46465.99
     },
     {
      "tramo": "1.000–2.000",
@@ -3974,8 +3974,8 @@
     },
     {
      "tramo": "> 10.000",
-     "casos": 4,
-     "venta": 82817.81
+     "casos": 5,
+     "venta": 93305.72
     }
    ],
    "ventas_grandes": [
@@ -4008,6 +4008,13 @@
      "familia": "Tanque"
     },
     {
+     "caso": "s/n",
+     "venta": 10487.91,
+     "provincia": "Chimbote",
+     "asesor": "Alberto",
+     "familia": "Biodigestor"
+    },
+    {
      "caso": "31046",
      "venta": 7308.4,
      "provincia": "Lima",
@@ -4026,13 +4033,6 @@
      "venta": 6623.0,
      "provincia": "Lima",
      "asesor": "Facundo",
-     "familia": "Tanque industrial"
-    },
-    {
-     "caso": "s/n",
-     "venta": 6623.0,
-     "provincia": "Lima",
-     "asesor": "Jair",
      "familia": "Tanque industrial"
     }
    ]
@@ -4125,7 +4125,7 @@
    "conversion_real": 0.0,
    "tablero_gestionados": 0.0,
    "tablero_contactados": 0.0,
-   "tablero_convertidos": 179.0
+   "tablero_convertidos": 193.0
   },
   {
    "periodo": "sin-fecha",
@@ -5193,163 +5193,163 @@
     "asesor": "Alberto",
     "importe": 214082.76,
     "ultimo_contacto": "2026-09-08",
-    "dias_sin_contacto": 101
+    "dias_sin_contacto": 102
    },
    {
     "caso": "15507",
     "asesor": "Jair",
     "importe": 173784.0,
     "ultimo_contacto": "2026-10-02",
-    "dias_sin_contacto": 77
+    "dias_sin_contacto": 78
    },
    {
     "caso": "30114",
     "asesor": "Facundo",
     "importe": 173570.0,
     "ultimo_contacto": "2026-11-24",
-    "dias_sin_contacto": 24
+    "dias_sin_contacto": 25
    },
    {
     "caso": "21754",
     "asesor": "Nati",
     "importe": 173170.0,
     "ultimo_contacto": "2026-10-14",
-    "dias_sin_contacto": 65
+    "dias_sin_contacto": 66
    },
    {
     "caso": "14586",
     "asesor": "Jair",
     "importe": 170000.0,
     "ultimo_contacto": "2026-09-22",
-    "dias_sin_contacto": 87
+    "dias_sin_contacto": 88
    },
    {
     "caso": "-",
     "asesor": "Facundo",
     "importe": 143000.0,
     "ultimo_contacto": "2026-12-10",
-    "dias_sin_contacto": 8
+    "dias_sin_contacto": 9
    },
    {
     "caso": "15513",
     "asesor": "Jair",
     "importe": 107683.08,
     "ultimo_contacto": "2026-09-15",
-    "dias_sin_contacto": 94
+    "dias_sin_contacto": 95
    },
    {
     "caso": "16293",
     "asesor": "Jair",
     "importe": 63417.0,
     "ultimo_contacto": "2026-09-12",
-    "dias_sin_contacto": 97
+    "dias_sin_contacto": 98
    },
    {
     "caso": "16860",
     "asesor": "Nati",
     "importe": 56999.5,
     "ultimo_contacto": "2026-09-15",
-    "dias_sin_contacto": 94
+    "dias_sin_contacto": 95
    },
    {
     "caso": "16613",
     "asesor": "Alberto",
     "importe": 48986.8,
     "ultimo_contacto": "2026-09-14",
-    "dias_sin_contacto": 95
+    "dias_sin_contacto": 96
    },
    {
     "caso": "14284",
     "asesor": "Jair",
     "importe": 45041.36,
     "ultimo_contacto": "2026-10-15",
-    "dias_sin_contacto": 64
+    "dias_sin_contacto": 65
    },
    {
     "caso": "-",
     "asesor": "Facundo",
     "importe": 43000.0,
     "ultimo_contacto": "2026-12-10",
-    "dias_sin_contacto": 8
+    "dias_sin_contacto": 9
    },
    {
     "caso": "32453",
     "asesor": "Jair",
     "importe": 38653.0,
     "ultimo_contacto": "2026-12-01",
-    "dias_sin_contacto": 17
+    "dias_sin_contacto": 18
    },
    {
     "caso": "16126",
     "asesor": "Alberto",
     "importe": 37025.0,
     "ultimo_contacto": "2026-09-11",
-    "dias_sin_contacto": 98
+    "dias_sin_contacto": 99
    },
    {
     "caso": "16151",
     "asesor": "Nati",
     "importe": 35894.0,
     "ultimo_contacto": "2026-09-11",
-    "dias_sin_contacto": 98
+    "dias_sin_contacto": 99
    },
    {
     "caso": "15763",
     "asesor": "Jair",
     "importe": 32108.0,
     "ultimo_contacto": "2026-09-22",
-    "dias_sin_contacto": 87
+    "dias_sin_contacto": 88
    },
    {
     "caso": "16820",
     "asesor": "Jair",
     "importe": 30322.0,
     "ultimo_contacto": "2026-09-22",
-    "dias_sin_contacto": 87
+    "dias_sin_contacto": 88
    },
    {
     "caso": "15538",
     "asesor": "Alberto",
     "importe": 22722.0,
     "ultimo_contacto": "2026-09-09",
-    "dias_sin_contacto": 100
+    "dias_sin_contacto": 101
    },
    {
     "caso": "14219",
     "asesor": "Jair",
     "importe": 13312.42,
     "ultimo_contacto": "2026-09-10",
-    "dias_sin_contacto": 99
+    "dias_sin_contacto": 100
    },
    {
     "caso": "15542",
     "asesor": "Jair",
     "importe": 12166.9,
     "ultimo_contacto": "2026-09-15",
-    "dias_sin_contacto": 94
+    "dias_sin_contacto": 95
    },
    {
     "caso": "31029",
     "asesor": "Jair",
     "importe": 8663.8,
     "ultimo_contacto": "2026-11-23",
-    "dias_sin_contacto": 25
+    "dias_sin_contacto": 26
    },
    {
     "caso": "15163",
     "asesor": "Jair",
     "importe": 7966.31,
     "ultimo_contacto": "2026-09-10",
-    "dias_sin_contacto": 99
+    "dias_sin_contacto": 100
    }
   ]
  },
  "calidad": {
-  "ventas_sin_numero_caso": 125,
+  "ventas_sin_numero_caso": 139,
   "lineas_total_distinto_cant_x_precio": 9,
   "monto_diferencia_total": 7014.86,
   "lineas_periodo_distinto_fecha": 0,
-  "lineas_familia_otros": 218,
+  "lineas_familia_otros": 224,
   "leads_sin_periodo_valido": 880
  }
 }
